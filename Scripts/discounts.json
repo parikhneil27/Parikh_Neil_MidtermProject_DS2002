@@ -1,0 +1,5 @@
+[
+  {"product_id": 1, "discount_rate": 0.10},
+  {"product_id": 2, "discount_rate": 0.15},
+  {"product_id": 3, "discount_rate": 0.05}
+]
